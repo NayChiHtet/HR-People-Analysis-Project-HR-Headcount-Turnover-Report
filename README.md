@@ -7,6 +7,9 @@ The report combines high-level workforce metrics with interactive breakdowns, al
 
 ## Questions (KPIs)
 •	Which departments have the highest number of employees?
+
 •	How is the workforce distributed by job level, work location, city, gender, and age?
+
 •	What are the employees' education levels and marital statuses?
+
 •	Which employees are leaving the organization, and what are the main reasons for their departures?
